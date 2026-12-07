@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" role="img" aria-label="fastfetch — elder@jarwis"><title>fastfetch — elder@jarwis</title>
+<defs>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ca9ee6"/>
+    <stop offset="0.5" stop-color="#8caaee"/>
+    <stop offset="1" stop-color="#81c8be"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="#99d1db" stop-opacity="1"/>
+    <stop offset="1" stop-color="#99d1db" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+  <rect x="1" y="1" width="1298" height="558" rx="16" fill="#232634" stroke="#414559" stroke-width="2"/>
+  <path d="M1 17 a16 16 0 0 1 16 -16 H1283 a16 16 0 0 1 16 16 V40 H1 Z" fill="#292c3c"/>
+  <line x1="1" y1="40" x2="1299" y2="40" stroke="#414559" stroke-width="1.5"/>
+  <circle cx="26" cy="21" r="6.5" fill="#e78284"/>
+  <circle cx="48" cy="21" r="6.5" fill="#e5c890"/>
+  <circle cx="70" cy="21" r="6.5" fill="#a6d189"/>
+  <text x="650.0" y="26" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14" fill="#838ba7">fastfetch — elder@jarwis</text>
+  <path d="M210.0,168.0 L113.0,224.0 L113.0,336.0 L210.0,392.0 L307.0,336.0 L307.0,224.0 Z" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="200.9" y1="197.9" x2="143.4" y2="231.1" stroke="#babbf1" stroke-width="4" stroke-linecap="round"><animate attributeName="opacity" values="1;0.15;1" dur="4s" repeatCount="indefinite"/></line>
+  <line x1="143.4" y1="328.9" x2="200.9" y2="362.1" stroke="#babbf1" stroke-width="4" stroke-linecap="round"><animate attributeName="opacity" values="1;0.15;1" dur="4s" repeatCount="indefinite"/></line>
+  <line x1="285.7" y1="313.2" x2="285.7" y2="246.8" stroke="#babbf1" stroke-width="4" stroke-linecap="round"><animate attributeName="opacity" values="1;0.15;1" dur="4s" repeatCount="indefinite"/></line>
+  <line x1="134.3" y1="246.8" x2="134.3" y2="313.2" stroke="#babbf1" stroke-width="4" stroke-linecap="round" opacity="0.15"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" repeatCount="indefinite"/></line>
+  <line x1="219.1" y1="362.1" x2="276.6" y2="328.9" stroke="#babbf1" stroke-width="4" stroke-linecap="round" opacity="0.15"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" repeatCount="indefinite"/></line>
+  <line x1="276.6" y1="231.1" x2="219.1" y2="197.9" stroke="#babbf1" stroke-width="4" stroke-linecap="round" opacity="0.15"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" repeatCount="indefinite"/></line>
+  <line x1="210.0" y1="160.0" x2="210.0" y2="146.0" stroke="#838ba7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="210.0" y="140.0" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" font-weight="700" fill="#a5adce">H</text>
+  <line x1="106.1" y1="220.0" x2="94.0" y2="213.0" stroke="#838ba7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="83.6" y="213.0" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" font-weight="700" fill="#a5adce">H</text>
+  <line x1="106.1" y1="340.0" x2="94.0" y2="347.0" stroke="#838ba7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="83.6" y="359.0" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" font-weight="700" fill="#a5adce">H</text>
+  <line x1="210.0" y1="400.0" x2="210.0" y2="414.0" stroke="#838ba7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="210.0" y="432.0" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" font-weight="700" fill="#a5adce">H</text>
+  <line x1="313.9" y1="340.0" x2="326.0" y2="347.0" stroke="#838ba7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="336.4" y="359.0" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" font-weight="700" fill="#a5adce">H</text>
+  <line x1="313.9" y1="220.0" x2="326.0" y2="213.0" stroke="#838ba7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="336.4" y="213.0" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" font-weight="700" fill="#a5adce">H</text>
+  <circle cx="210" cy="280" r="48" fill="none" stroke="#626880" stroke-width="2" stroke-dasharray="6 8">
+    <animateTransform attributeName="transform" type="rotate" from="0 210 280" to="360 210 280" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <circle r="14" fill="url(#glow)" opacity="0.45"/>
+    <circle r="5" fill="#99d1db"/>
+    <animateMotion path="M258,280 a48,48 0 1,1 -96,0 a48,48 0 1,1 96,0" dur="3.6s" begin="-0.0s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle r="14" fill="url(#glow)" opacity="0.45"/>
+    <circle r="5" fill="#ca9ee6"/>
+    <animateMotion path="M258,280 a48,48 0 1,1 -96,0 a48,48 0 1,1 96,0" dur="3.6s" begin="-1.2s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle r="14" fill="url(#glow)" opacity="0.45"/>
+    <circle r="5" fill="#81c8be"/>
+    <animateMotion path="M258,280 a48,48 0 1,1 -96,0 a48,48 0 1,1 96,0" dur="3.6s" begin="-2.4s" repeatCount="indefinite"/>
+  </g>
+  <text x="210" y="460" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14" fill="#838ba7">C₆H₆ · elétrons π deslocalizados</text>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
+    <text x="420" y="92" font-size="20" font-weight="700"><tspan fill="#ca9ee6">elder</tspan><tspan fill="#c6d0f5">@</tspan><tspan fill="#8caaee">jarwis</tspan></text>
+    <text x="420" y="112" font-size="16" fill="#626880">────────────</text>
+    <text x="420" y="142" font-size="16"><tspan fill="#ca9ee6" font-weight="700">OS</tspan><tspan x="550" fill="#c6d0f5">CachyOS · Arch Linux · Artix</tspan>
+    </text>
+    <text x="420" y="172" font-size="16"><tspan fill="#8caaee" font-weight="700">WM</tspan><tspan x="550" fill="#c6d0f5">Hyprland · MangoWM · bspwm · Wayfire</tspan>
+    </text>
+    <text x="420" y="202" font-size="16"><tspan fill="#85c1dc" font-weight="700">Shell</tspan><tspan x="550" fill="#c6d0f5">fish + Starship</tspan>
+    </text>
+    <text x="420" y="232" font-size="16"><tspan fill="#81c8be" font-weight="700">Terminal</tspan><tspan x="550" fill="#c6d0f5">kitty</tspan>
+    </text>
+    <text x="420" y="262" font-size="16"><tspan fill="#a6d189" font-weight="700">Tema</tspan><tspan x="550" fill="#c6d0f5">Catppuccin Frappé / Latte</tspan>
+    </text>
+    <text x="420" y="292" font-size="16"><tspan fill="#e5c890" font-weight="700">Formação</tspan><tspan x="550" fill="#c6d0f5">Bacharel em Química c/ Atribuições Tecnológicas — UFRJ</tspan>
+    </text>
+    <text x="420" y="322" font-size="16"><tspan fill="#ef9f76" font-weight="700">Cursando</tspan><tspan x="550" fill="#c6d0f5">Ciência da Computação + Matemática — UNINTER</tspan>
+    </text>
+    <text x="420" y="352" font-size="16"><tspan fill="#e78284" font-weight="700">Ofício</tspan><tspan x="550" fill="#c6d0f5">Instrumentação de Ensaios em Voo — IPEV/DCTA</tspan>
+    </text>
+    <text x="420" y="382" font-size="16"><tspan fill="#f4b8e4" font-weight="700">Linguagens</tspan><tspan x="550" fill="#c6d0f5">Python · Bash · fish · Lua · JavaScript · SQL · LaTeX</tspan>
+    </text>
+    <text x="420" y="412" font-size="16"><tspan fill="#babbf1" font-weight="700">Web/Dados</tspan><tspan x="550" fill="#c6d0f5">Supabase · PostgreSQL · MySQL · Vercel · GitHub Pages</tspan>
+    </text>
+    <text x="420" y="442" font-size="16"><tspan fill="#99d1db" font-weight="700">Ciência</tspan><tspan x="550" fill="#c6d0f5">Fourier/DSP · RF/EMI · Química Quântica · Pesq. Operacional</tspan>
+    </text>
+    <text x="420" y="472" font-size="16"><tspan fill="#eebebe" font-weight="700">Hobbies</tspan><tspan x="550" fill="#c6d0f5">aviação · patins inline</tspan>
+    </text>
+    <text x="420" y="502" font-size="16"><tspan fill="#f2d5cf" font-weight="700">Uptime</tspan><tspan x="550" fill="#c6d0f5">35 anos de ciência · 23 de GNU/Linux</tspan>
+    </text>
+    <rect x="420" y="534" width="32" height="18" rx="4" fill="#e78284"/>
+    <rect x="458" y="534" width="32" height="18" rx="4" fill="#ef9f76"/>
+    <rect x="496" y="534" width="32" height="18" rx="4" fill="#e5c890"/>
+    <rect x="534" y="534" width="32" height="18" rx="4" fill="#a6d189"/>
+    <rect x="572" y="534" width="32" height="18" rx="4" fill="#81c8be"/>
+    <rect x="610" y="534" width="32" height="18" rx="4" fill="#99d1db"/>
+    <rect x="648" y="534" width="32" height="18" rx="4" fill="#8caaee"/>
+    <rect x="686" y="534" width="32" height="18" rx="4" fill="#babbf1"/>
+    <rect x="724" y="534" width="32" height="18" rx="4" fill="#ca9ee6"/>
+    <rect x="762" y="534" width="32" height="18" rx="4" fill="#f4b8e4"/>
+    <rect x="800" y="534" width="32" height="18" rx="4" fill="#eebebe"/>
+    <rect x="838" y="534" width="32" height="18" rx="4" fill="#f2d5cf"/>
+  </g>
+</svg>

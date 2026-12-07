@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="380" viewBox="0 0 1300 380" role="img" aria-label="Trajetória de Elder M. Fouraux"><title>Trajetória de Elder M. Fouraux</title>
+
+  <rect x="1" y="1" width="1298" height="378" rx="16" fill="#dce0e8" stroke="#ccd0da" stroke-width="2"/>
+  <path d="M1 17 a16 16 0 0 1 16 -16 H1283 a16 16 0 0 1 16 16 V40 H1 Z" fill="#e6e9ef"/>
+  <line x1="1" y1="40" x2="1299" y2="40" stroke="#ccd0da" stroke-width="1.5"/>
+  <circle cx="26" cy="21" r="6.5" fill="#d20f39"/>
+  <circle cx="48" cy="21" r="6.5" fill="#df8e1d"/>
+  <circle cx="70" cy="21" r="6.5" fill="#40a02b"/>
+  <text x="650.0" y="26" text-anchor="middle" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14" fill="#8c8fa1">history | trajetória</text>
+  <defs>
+    <linearGradient id="axis" gradientUnits="userSpaceOnUse" x1="105" y1="0" x2="1195" y2="0">
+      <stop offset="0" stop-color="#8839ef"/>
+      <stop offset="0.5" stop-color="#40a02b"/>
+      <stop offset="1" stop-color="#1e66f5"/>
+    </linearGradient>
+  </defs>
+  <line x1="105" y1="215" x2="1195" y2="215" stroke="url(#axis)" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="135.0" y1="215" x2="135.0" y2="189" stroke="#8839ef" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="135.0" cy="215" r="13" fill="#dce0e8" stroke="#8839ef" stroke-width="3"/>
+    <circle cx="135.0" cy="215" r="5" fill="#8839ef">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+    <text x="135.0" y="123" font-size="22" font-weight="800" fill="#8839ef">1991</text>
+    <text x="135.0" y="147" font-size="13.5" fill="#4c4f69">Bacharelado em Química</text>
+    <text x="135.0" y="165" font-size="12.5" fill="#6c6f85">UFRJ · Atrib. Tecnológicas</text>
+  </g>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="282.1" y1="215" x2="282.1" y2="241" stroke="#ea76cb" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="282.1" cy="215" r="13" fill="#dce0e8" stroke="#ea76cb" stroke-width="3"/>
+    <circle cx="282.1" cy="215" r="5" fill="#ea76cb">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="0.25s" repeatCount="indefinite"/>
+    </circle>
+    <text x="282.1" y="277" font-size="22" font-weight="800" fill="#ea76cb">1993</text>
+    <text x="282.1" y="301" font-size="13.5" fill="#4c4f69">Iniciação Científica</text>
+    <text x="282.1" y="319" font-size="12.5" fill="#6c6f85">Química Teórica · UFRJ</text>
+  </g>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="429.3" y1="215" x2="429.3" y2="189" stroke="#d20f39" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="429.3" cy="215" r="13" fill="#dce0e8" stroke="#d20f39" stroke-width="3"/>
+    <circle cx="429.3" cy="215" r="5" fill="#d20f39">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="0.50s" repeatCount="indefinite"/>
+    </circle>
+    <text x="429.3" y="123" font-size="22" font-weight="800" fill="#d20f39">1995</text>
+    <text x="429.3" y="147" font-size="13.5" fill="#4c4f69">VIII Simpósio Brasileiro</text>
+    <text x="429.3" y="165" font-size="12.5" fill="#6c6f85">de Química Teórica</text>
+  </g>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="576.4" y1="215" x2="576.4" y2="241" stroke="#fe640b" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="576.4" cy="215" r="13" fill="#dce0e8" stroke="#fe640b" stroke-width="3"/>
+    <circle cx="576.4" cy="215" r="5" fill="#fe640b">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="0.75s" repeatCount="indefinite"/>
+    </circle>
+    <text x="576.4" y="277" font-size="22" font-weight="800" fill="#fe640b">1999</text>
+    <text x="576.4" y="301" font-size="13.5" fill="#4c4f69">Sargento Especialista</text>
+    <text x="576.4" y="319" font-size="12.5" fill="#6c6f85">em Eletrônica · EEAR</text>
+  </g>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="723.6" y1="215" x2="723.6" y2="189" stroke="#df8e1d" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="723.6" cy="215" r="13" fill="#dce0e8" stroke="#df8e1d" stroke-width="3"/>
+    <circle cx="723.6" cy="215" r="5" fill="#df8e1d">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="1.00s" repeatCount="indefinite"/>
+    </circle>
+    <text x="723.6" y="123" font-size="22" font-weight="800" fill="#df8e1d">2003</text>
+    <text x="723.6" y="147" font-size="13.5" fill="#4c4f69">Primeiro contato</text>
+    <text x="723.6" y="165" font-size="12.5" fill="#6c6f85">com GNU/Linux 🐧</text>
+  </g>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="870.7" y1="215" x2="870.7" y2="241" stroke="#40a02b" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="870.7" cy="215" r="13" fill="#dce0e8" stroke="#40a02b" stroke-width="3"/>
+    <circle cx="870.7" cy="215" r="5" fill="#40a02b">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="1.25s" repeatCount="indefinite"/>
+    </circle>
+    <text x="870.7" y="277" font-size="22" font-weight="800" fill="#40a02b">2006</text>
+    <text x="870.7" y="301" font-size="13.5" fill="#4c4f69">Instrumentação de</text>
+    <text x="870.7" y="319" font-size="12.5" fill="#6c6f85">Ensaios em Voo · IPEV</text>
+  </g>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="1017.9" y1="215" x2="1017.9" y2="189" stroke="#209fb5" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="1017.9" cy="215" r="13" fill="#dce0e8" stroke="#209fb5" stroke-width="3"/>
+    <circle cx="1017.9" cy="215" r="5" fill="#209fb5">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="1.50s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1017.9" y="123" font-size="22" font-weight="800" fill="#209fb5">2024</text>
+    <text x="1017.9" y="147" font-size="13.5" fill="#4c4f69">Ciência da Computação</text>
+    <text x="1017.9" y="165" font-size="12.5" fill="#6c6f85">UNINTER</text>
+  </g>
+  <g font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" text-anchor="middle">
+    <line x1="1165.0" y1="215" x2="1165.0" y2="241" stroke="#1e66f5" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="1165.0" cy="215" r="13" fill="#dce0e8" stroke="#1e66f5" stroke-width="3"/>
+    <circle cx="1165.0" cy="215" r="5" fill="#1e66f5">
+      <animate attributeName="r" values="5;7;5" dur="2s" begin="1.75s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1165.0" y="277" font-size="22" font-weight="800" fill="#1e66f5">2025</text>
+    <text x="1165.0" y="301" font-size="13.5" fill="#4c4f69">Matemática · UNINTER</text>
+    <text x="1165.0" y="319" font-size="12.5" fill="#6c6f85">monitor em 2026</text>
+  </g>
+  <g>
+    <path d="M-14,-9 L16,0 L-14,9 L-8,0 Z" fill="#4c4f69"/>
+    <path d="M-8,0 L16,0" stroke="#dce0e8" stroke-width="1.2"/>
+    <animateMotion path="M105,201 C435,171 865,231 1195,201" dur="9s" rotate="auto" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="9s" repeatCount="indefinite"/>
+  </g>
+  <text x="1270" y="358" text-anchor="end" font-family="'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#9ca0b0">❯ próximo: trabalhar com software, ciência e Linux_</text>
+</svg>
