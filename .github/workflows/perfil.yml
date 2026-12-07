@@ -1,16 +1,17 @@
 # ==============================================================================
-#  File        : .github/workflows/cobrinha.yml
+#  File        : .github/workflows/perfil.yml
 #  Project     : eldermf/eldermf — GitHub profile README
-#  Description : Generates the "snake eating contributions" animation in
-#                Catppuccin Frappé (dark) and Latte (light) and publishes it
-#                to the `output` branch, which the README reads from.
+#  Description : Every 6 hours, regenerates the self-hosted statistics cards
+#                (stats, languages, streak, activity) and the contribution
+#                snake, in Catppuccin Frappé and Latte, and publishes them to
+#                the `output` branch that the README reads from.
 # ==============================================================================
 
-name: Cobrinha de contribuições
+name: Atualizar perfil
 
 on:
   schedule:
-    - cron: "17 */12 * * *"   # a cada 12 horas
+    - cron: "17 */6 * * *"    # a cada 6 horas
   workflow_dispatch:          # botão "Run workflow" na aba Actions
   push:
     branches: [main]
@@ -18,11 +19,23 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Gerar os cartões de estatísticas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/estatisticas.py "${{ github.repository_owner }}" dist
+
       - name: Gerar a cobrinha
         uses: Platane/snk@v3
         with:
@@ -36,5 +49,6 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          keep_history: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
