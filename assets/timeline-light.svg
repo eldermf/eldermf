@@ -92,8 +92,8 @@
       <animate attributeName="r" values="5;7;5" dur="2s" begin="1.75s" repeatCount="indefinite"/>
     </circle>
     <text x="1165.0" y="277" font-size="22" font-weight="800" fill="#1e66f5">2025</text>
-    <text x="1165.0" y="301" font-size="13.5" fill="#4c4f69">Matemática · UNINTER</text>
-    <text x="1165.0" y="319" font-size="12.5" fill="#6c6f85">monitor em 2026</text>
+    <text x="1165.0" y="301" font-size="13.5" fill="#4c4f69">Bacharelado em Matemática</text>
+    <text x="1165.0" y="319" font-size="12.5" fill="#6c6f85">UNINTER · monitor em 2026</text>
   </g>
   <g>
     <path d="M-14,-9 L16,0 L-14,9 L-8,0 Z" fill="#4c4f69"/>

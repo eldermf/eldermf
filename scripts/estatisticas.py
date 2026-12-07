@@ -50,6 +50,9 @@ query($login: String!) {
   }
 }"""
 
+# languages hidden from the card (editor/config files, not projects)
+IGNORAR = {"Vim Script", "Vim script", "VimL", "Emacs Lisp"}
+
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
 
@@ -90,6 +93,8 @@ def process(u):
     for r in u["repositories"]["nodes"]:
         stars += r["stargazerCount"]
         for e in r["languages"]["edges"]:
+            if e["node"]["name"] in IGNORAR:
+                continue
             langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
     total = sum(langs.values()) or 1
     top = sorted(langs.items(), key=lambda x: -x[1])[:8]

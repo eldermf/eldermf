@@ -111,7 +111,7 @@ def header(c, mode):
     <text x="48" y="92" font-size="20"><tspan fill="{c['green']}">❯</tspan><tspan fill="{c['text']}"> whoami</tspan></text>
     <text x="46" y="158" font-size="54" font-weight="800" fill="url(#nameGrad)">Elder M. Fouraux</text>
     <text x="48" y="198" font-size="19" fill="{c['subtext1']}">Químico <tspan fill="{c['overlay0']}">·</tspan> Instrumentação de Ensaios em Voo <tspan fill="{c['overlay0']}">·</tspan> Dev em formação</text>
-    <text x="48" y="226" font-size="15" fill="{c['overlay1']}">B.Sc. Química (UFRJ) · Ciência da Computação + Matemática (UNINTER)</text>
+    <text x="48" y="226" font-size="15" fill="{c['overlay1']}">B.Sc. Química (UFRJ) · Ciência da Computação + Bacharelado em Matemática (UNINTER)</text>
   </g>''')
 
     # typing line
@@ -194,9 +194,10 @@ INFO = [
     ("WM", "Hyprland · MangoWM · bspwm · Wayfire"),
     ("Shell", "fish + Starship"),
     ("Terminal", "kitty"),
+    ("Editor", "Neovim · Vim (a IDE preferida)"),
     ("Tema", "Catppuccin Frappé / Latte"),
     ("Formação", "Bacharel em Química c/ Atribuições Tecnológicas — UFRJ"),
-    ("Cursando", "Ciência da Computação + Matemática — UNINTER"),
+    ("Cursando", "Ciência da Computação + Bacharelado em Matemática — UNINTER"),
     ("Ofício", "Instrumentação de Ensaios em Voo — IPEV/DCTA"),
     ("Linguagens", "Python · Bash · fish · Lua · JavaScript · SQL · LaTeX"),
     ("Web/Dados", "Supabase · PostgreSQL · MySQL · Vercel · GitHub Pages"),
@@ -207,7 +208,7 @@ INFO = [
 
 
 def fastfetch(c, mode):
-    W, H = 1300, 560
+    W, H = 1300, 600
     o = [svg_open(W, H, "fastfetch — elder@jarwis")]
     keycols = [c['mauve'], c['blue'], c['sapphire'], c['teal'], c['green'],
                c['yellow'], c['peach'], c['red'], c['pink'], c['lavender'],
@@ -226,7 +227,7 @@ def fastfetch(c, mode):
     o.append(window(c, W, H, "fastfetch — elder@jarwis"))
 
     # benzene ring
-    cx, cy, R = 210, 280, 112
+    cx, cy, R = 210, 300, 112
     v = [(cx + R * math.cos(math.radians(90 + 60 * i)),
           cy - R * math.sin(math.radians(90 + 60 * i))) for i in range(6)]
     hexpath = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in v) + " Z"
@@ -300,7 +301,7 @@ EVENTS = [
     ("2003", "Primeiro contato", "com GNU/Linux 🐧", "yellow"),
     ("2006", "Instrumentação de", "Ensaios em Voo · IPEV", "green"),
     ("2024", "Ciência da Computação", "UNINTER", "sapphire"),
-    ("2025", "Matemática · UNINTER", "monitor em 2026", "blue"),
+    ("2025", "Bacharelado em Matemática", "UNINTER · monitor em 2026", "blue"),
 ]
 
 

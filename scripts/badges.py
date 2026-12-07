@@ -125,6 +125,7 @@ INFO = [
     ("local", "Brasil", "remoto ou híbrido", "#ef9f76", None),
 ]
 TECH = [
+    ("Neovim", "#a6d189", "neovim"), ("Vim", "#81c8be", "vim"),
     ("fish shell", "#81c8be", "fish"), ("Starship", "#e78284", "starship"),
     ("Hyprland", "#99d1db", "hyprland"), ("CachyOS", "#a6d189", "archlinux"),
     ("kitty", "#e5c890", "gnometerminal"), ("NumPy", "#8caaee", "numpy"),

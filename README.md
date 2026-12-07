@@ -32,15 +32,15 @@ Sou um **químico que virou desenvolvedor** — ou, como prefiro dizer, alguém 
 
 - ⚗️ **Bacharel em Química com Atribuições Tecnológicas** pela **UFRJ** (1991–95), com Iniciação Científica em **Química Teórica** — estrutura eletrônica, métodos semiempíricos e modelagem molecular.
 - 🔧 **Sargento Especialista em Eletrônica** (EEAR, 1999) e, desde 2006, **técnico em Instrumentação de Ensaios em Voo** no **IPEV/DCTA** — aviônicos, NAV/COMM, VOR, transponders, EMI e aquisição de dados.
-- 🐧 **Usuário de GNU/Linux desde 2003**. Hoje vivo entre CachyOS, Arch, Hyprland e MangoWM, tudo em Catppuccin Frappé.
-- 🎓 Cursando **Ciência da Computação** e **Matemática** na **UNINTER** (2024–2028) e **monitor de Matemática** em 2026.
+- 🐧 **Usuário de GNU/Linux desde 2003**. Hoje vivo entre CachyOS, Arch, Hyprland e MangoWM, tudo em Catppuccin Frappé — e escrevendo código no **Neovim/Vim**, meu editor preferido.
+- 🎓 Cursando **Ciência da Computação** e o **Bacharelado em Matemática** na **UNINTER** (2024–2028) e **monitor de Matemática** em 2026.
 - 🎯 Objetivo: **trabalhar com software**, de preferência onde ciência, dados e Linux se encontram.
 
 <details>
 <summary><b>🇬🇧 English version</b></summary>
 <br>
 
-I'm a **chemist turned software developer**: B.Sc. in Chemistry (UFRJ, Brazil) with undergraduate research in theoretical chemistry, an avionics electronics specialist, and a **flight test instrumentation technician** since 2006. I've been a GNU/Linux user since 2003 and I'm currently reading **Computer Science** and **Mathematics** at UNINTER.
+I'm a **chemist turned software developer**: B.Sc. in Chemistry (UFRJ, Brazil) with undergraduate research in theoretical chemistry, an avionics electronics specialist, and a **flight test instrumentation technician** since 2006. I've been a GNU/Linux user since 2003 and I'm currently reading for a **B.Sc. in Computer Science** and a **B.Sc. in Mathematics** at UNINTER. My editor of choice is **Neovim/Vim**.
 
 I write Python and shell scripts, work with signal processing (FFT, RF/EMI) and build web apps backed by PostgreSQL/Supabase. Open to IT projects, internships and freelance work — remote or hybrid.
 
@@ -66,6 +66,8 @@ I write Python and shell scripts, work with signal processing (FFT, RF/EMI) and 
 
 <br><br>
 
+![Neovim](assets/badges/neovim.svg)
+![Vim](assets/badges/vim.svg)
 ![fish](assets/badges/fish-shell.svg)
 ![Starship](assets/badges/starship.svg)
 ![Hyprland](assets/badges/hyprland.svg)
@@ -86,7 +88,7 @@ I write Python and shell scripts, work with signal processing (FFT, RF/EMI) and 
 <td width="25%" valign="top">
 
 **💻 Código**<br>
-Python · Bash · fish · Lua · JavaScript · HTML/CSS · SQL · LaTeX/XeLaTeX
+Python · Bash · fish · Lua · JavaScript · HTML/CSS · SQL · LaTeX/XeLaTeX<br>✍️ editor: **Neovim/Vim**
 
 </td>
 <td width="25%" valign="top">
@@ -191,7 +193,7 @@ Leitor de PDF em voz alta com **Piper TTS** (pt-BR), orçamento doméstico em **
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
-  <img alt="Linha do tempo: Química na UFRJ (1991), IC em Química Teórica (1993), Simpósio de Química Teórica (1995), Eletrônica na EEAR (1999), GNU/Linux (2003), Ensaios em Voo no IPEV (2006), Ciência da Computação (2024) e Matemática (2025) na UNINTER" src="assets/timeline-dark.svg" width="100%">
+  <img alt="Linha do tempo: Química na UFRJ (1991), IC em Química Teórica (1993), Simpósio de Química Teórica (1995), Eletrônica na EEAR (1999), GNU/Linux (2003), Ensaios em Voo no IPEV (2006), Ciência da Computação (2024) e Bacharelado em Matemática (2025) na UNINTER" src="assets/timeline-dark.svg" width="100%">
 </picture>
 </div>
 
@@ -245,7 +247,8 @@ Leitor de PDF em voz alta com **Piper TTS** (pt-BR), orçamento doméstico em **
 ## `❯ cat ~/.config/fish/agora.fish`
 
 ```fish
-set -l cursando   "Ciência da Computação" "Matemática"          # UNINTER
+set -gx EDITOR    nvim                                          # sempre
+set -l cursando   "Ciência da Computação" "Bacharelado em Matemática"  # UNINTER
 set -l estudando  "Pesquisa Operacional" "Inteligência Computacional" \
                   "Métodos Computacionais p/ Sistemas Lineares"
 set -l construindo "apps web com Supabase" "rices em Hyprland/MangoWM"
