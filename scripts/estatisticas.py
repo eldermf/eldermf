@@ -51,7 +51,7 @@ query($login: String!) {
 }"""
 
 # languages hidden from the card (editor/config files, not projects)
-IGNORAR = {"Vim Script", "Vim script", "VimL", "Emacs Lisp"}
+IGNORAR = {"Vim Script", "Vim script", "VimL", "Vim Snippet", "Emacs Lisp"}
 
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
