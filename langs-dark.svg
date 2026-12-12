@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-label="linguagens --top">
+<title>linguagens --top</title>
+<style>
+  .t { font-family: 'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+</style>
+<rect x="1" y="1" width="638" height="258" rx="14" fill="#232634" stroke="#414559" stroke-width="2"/>
+<path d="M1 15 a14 14 0 0 1 14 -14 H625 a14 14 0 0 1 14 14 V36 H1 Z" fill="#292c3c"/>
+<line x1="1" y1="36" x2="639" y2="36" stroke="#414559" stroke-width="1.5"/>
+<circle cx="22" cy="19" r="5.5" fill="#e78284"/><circle cx="40" cy="19" r="5.5" fill="#e5c890"/><circle cx="58" cy="19" r="5.5" fill="#a6d189"/>
+<text class="t" x="320.0" y="24" text-anchor="middle" font-size="13" fill="#838ba7">linguagens --top</text>
+<clipPath id="bar"><rect x="30" y="62" width="580" height="14" rx="7"/></clipPath><g clip-path="url(#bar)"><rect x="30" y="62" width="580" height="14" fill="#414559"/>
+<rect x="30.0" y="62" width="464.5" height="14" fill="#ca9ee6"><animate attributeName="width" values="0;0;464.5" keyTimes="0;0.000;1" dur="0.60s" fill="freeze"/></rect>
+<rect x="494.5" y="62" width="39.6" height="14" fill="#8caaee"><animate attributeName="width" values="0;0;39.6" keyTimes="0;0.200;1" dur="0.75s" fill="freeze"/></rect>
+<rect x="534.1" y="62" width="20.6" height="14" fill="#81c8be"><animate attributeName="width" values="0;0;20.6" keyTimes="0;0.333;1" dur="0.90s" fill="freeze"/></rect>
+<rect x="554.7" y="62" width="18.7" height="14" fill="#ef9f76"><animate attributeName="width" values="0;0;18.7" keyTimes="0;0.429;1" dur="1.05s" fill="freeze"/></rect>
+<rect x="573.4" y="62" width="10.5" height="14" fill="#f4b8e4"><animate attributeName="width" values="0;0;10.5" keyTimes="0;0.500;1" dur="1.20s" fill="freeze"/></rect>
+<rect x="583.9" y="62" width="8.4" height="14" fill="#e5c890"><animate attributeName="width" values="0;0;8.4" keyTimes="0;0.556;1" dur="1.35s" fill="freeze"/></rect>
+<rect x="592.3" y="62" width="4.7" height="14" fill="#99d1db"><animate attributeName="width" values="0;0;4.7" keyTimes="0;0.600;1" dur="1.50s" fill="freeze"/></rect>
+<rect x="597.0" y="62" width="4.3" height="14" fill="#a6d189"><animate attributeName="width" values="0;0;4.3" keyTimes="0;0.636;1" dur="1.65s" fill="freeze"/></rect>
+</g>
+<g class="t fade">
+  <circle cx="40" cy="107" r="6" fill="#ca9ee6"/>
+  <text x="56" y="112" font-size="15" fill="#c6d0f5">Shell</text>
+  <text x="294" y="112" font-size="14" text-anchor="end" fill="#a5adce">80.1%</text>
+</g>
+<g class="t fade">
+  <circle cx="340" cy="107" r="6" fill="#8caaee"/>
+  <text x="356" y="112" font-size="15" fill="#c6d0f5">QML</text>
+  <text x="594" y="112" font-size="14" text-anchor="end" fill="#a5adce">6.8%</text>
+</g>
+<g class="t fade">
+  <circle cx="40" cy="141" r="6" fill="#81c8be"/>
+  <text x="56" y="146" font-size="15" fill="#c6d0f5">Ruby</text>
+  <text x="294" y="146" font-size="14" text-anchor="end" fill="#a5adce">3.6%</text>
+</g>
+<g class="t fade">
+  <circle cx="340" cy="141" r="6" fill="#ef9f76"/>
+  <text x="356" y="146" font-size="15" fill="#c6d0f5">Python</text>
+  <text x="594" y="146" font-size="14" text-anchor="end" fill="#a5adce">3.2%</text>
+</g>
+<g class="t fade">
+  <circle cx="40" cy="175" r="6" fill="#f4b8e4"/>
+  <text x="56" y="180" font-size="15" fill="#c6d0f5">CSS</text>
+  <text x="294" y="180" font-size="14" text-anchor="end" fill="#a5adce">1.8%</text>
+</g>
+<g class="t fade">
+  <circle cx="340" cy="175" r="6" fill="#e5c890"/>
+  <text x="356" y="180" font-size="15" fill="#c6d0f5">HTML</text>
+  <text x="594" y="180" font-size="14" text-anchor="end" fill="#a5adce">1.4%</text>
+</g>
+<g class="t fade">
+  <circle cx="40" cy="209" r="6" fill="#99d1db"/>
+  <text x="56" y="214" font-size="15" fill="#c6d0f5">JavaScript</text>
+  <text x="294" y="214" font-size="14" text-anchor="end" fill="#a5adce">0.8%</text>
+</g>
+<g class="t fade">
+  <circle cx="340" cy="209" r="6" fill="#a6d189"/>
+  <text x="356" y="214" font-size="15" fill="#c6d0f5">Scheme</text>
+  <text x="594" y="214" font-size="14" text-anchor="end" fill="#a5adce">0.7%</text>
+</g>
+</svg>

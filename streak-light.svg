@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="210" viewBox="0 0 1300 210" role="img" aria-label="streak — sequência de contribuições">
+<title>streak — sequência de contribuições</title>
+<style>
+  .t { font-family: 'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+</style>
+<rect x="1" y="1" width="1298" height="208" rx="14" fill="#dce0e8" stroke="#ccd0da" stroke-width="2"/>
+<path d="M1 15 a14 14 0 0 1 14 -14 H1285 a14 14 0 0 1 14 14 V36 H1 Z" fill="#e6e9ef"/>
+<line x1="1" y1="36" x2="1299" y2="36" stroke="#ccd0da" stroke-width="1.5"/>
+<circle cx="22" cy="19" r="5.5" fill="#d20f39"/><circle cx="40" cy="19" r="5.5" fill="#df8e1d"/><circle cx="58" cy="19" r="5.5" fill="#40a02b"/>
+<text class="t" x="650.0" y="24" text-anchor="middle" font-size="13" fill="#8c8fa1">streak — sequência de contribuições</text>
+<g class="t fade" text-anchor="middle">
+  <text x="217" y="112" font-size="44" font-weight="800" fill="#4c4f69">33</text>
+  <text x="217" y="146" font-size="16" font-weight="700" fill="#1e66f5">Contribuições</text>
+  <text x="217" y="170" font-size="13" fill="#6c6f85">07 dez 2025 – hoje</text>
+</g>
+<g class="t fade" text-anchor="middle">
+  <text x="650" y="112" font-size="44" font-weight="800" fill="#4c4f69">0</text>
+  <text x="650" y="146" font-size="16" font-weight="700" fill="#fe640b">Sequência atual</text>
+  <text x="650" y="170" font-size="13" fill="#6c6f85">dias seguidos</text>
+</g>
+<g class="t fade" text-anchor="middle">
+  <text x="1083" y="112" font-size="44" font-weight="800" fill="#4c4f69">3</text>
+  <text x="1083" y="146" font-size="16" font-weight="700" fill="#8839ef">Maior sequência</text>
+  <text x="1083" y="170" font-size="13" fill="#6c6f85">no último ano</text>
+</g>
+<g transform="translate(639 44)">
+  <path d="M11 0 C14 7 22 10 22 19 a11 11 0 0 1 -22 0 C0 12 6 9 7 3 C9 7 10 9 11 0 Z" fill="#fe640b">
+    <animateTransform attributeName="transform" type="scale" values="1 1;1.04 0.96;1 1" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M11 11 C13 15 16 17 16 21 a5 5 0 0 1 -10 0 C6 18 9 16 11 11 Z" fill="#df8e1d"/>
+</g>
+<line x1="433" y1="70" x2="433" y2="176" stroke="#ccd0da" stroke-width="2"/>
+<line x1="867" y1="70" x2="867" y2="176" stroke="#ccd0da" stroke-width="2"/>
+</svg>

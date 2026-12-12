@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="340" viewBox="0 0 1300 340" role="img" aria-label="git log --since='31 days ago' | contribuições por dia">
+<title>git log --since='31 days ago' | contribuições por dia</title>
+<style>
+  .t { font-family: 'JetBrains Mono','JetBrainsMono Nerd Font','Fira Code','Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+</style>
+<rect x="1" y="1" width="1298" height="338" rx="14" fill="#dce0e8" stroke="#ccd0da" stroke-width="2"/>
+<path d="M1 15 a14 14 0 0 1 14 -14 H1285 a14 14 0 0 1 14 14 V36 H1 Z" fill="#e6e9ef"/>
+<line x1="1" y1="36" x2="1299" y2="36" stroke="#ccd0da" stroke-width="1.5"/>
+<circle cx="22" cy="19" r="5.5" fill="#d20f39"/><circle cx="40" cy="19" r="5.5" fill="#df8e1d"/><circle cx="58" cy="19" r="5.5" fill="#40a02b"/>
+<text class="t" x="650.0" y="24" text-anchor="middle" font-size="13" fill="#8c8fa1">git log --since='31 days ago' | contribuições por dia</text>
+<line x1="70" y1="290.0" x2="1260" y2="290.0" stroke="#ccd0da" stroke-dasharray="4 6"/><text class="t" x="58" y="294.0" text-anchor="end" font-size="12" fill="#8c8fa1">0</text>
+<line x1="70" y1="235.0" x2="1260" y2="235.0" stroke="#ccd0da" stroke-dasharray="4 6"/><text class="t" x="58" y="239.0" text-anchor="end" font-size="12" fill="#8c8fa1">2</text>
+<line x1="70" y1="180.0" x2="1260" y2="180.0" stroke="#ccd0da" stroke-dasharray="4 6"/><text class="t" x="58" y="184.0" text-anchor="end" font-size="12" fill="#8c8fa1">4</text>
+<line x1="70" y1="125.0" x2="1260" y2="125.0" stroke="#ccd0da" stroke-dasharray="4 6"/><text class="t" x="58" y="129.0" text-anchor="end" font-size="12" fill="#8c8fa1">5</text>
+<line x1="70" y1="70.0" x2="1260" y2="70.0" stroke="#ccd0da" stroke-dasharray="4 6"/><text class="t" x="58" y="74.0" text-anchor="end" font-size="12" fill="#8c8fa1">7</text>
+<defs>
+  <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1e66f5" stop-opacity="0.45"/><stop offset="1" stop-color="#1e66f5" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="1260" y2="0">
+    <stop offset="0" stop-color="#179299"/><stop offset="0.5" stop-color="#1e66f5"/><stop offset="1" stop-color="#8839ef"/>
+  </linearGradient>
+  <clipPath id="reveal"><rect x="60" y="40" width="1220" height="340"><animate attributeName="width" from="0" to="1220" dur="2s" fill="freeze"/></rect></clipPath>
+</defs>
+<g clip-path="url(#reveal)">
+  <path d="M70,290 L70.0,290.0 L109.7,290.0 L149.3,290.0 L189.0,290.0 L228.7,290.0 L268.3,290.0 L308.0,290.0 L347.7,290.0 L387.3,290.0 L427.0,290.0 L466.7,290.0 L506.3,290.0 L546.0,290.0 L585.7,290.0 L625.3,290.0 L665.0,290.0 L704.7,290.0 L744.3,290.0 L784.0,290.0 L823.7,290.0 L863.3,290.0 L903.0,290.0 L942.7,290.0 L982.3,290.0 L1022.0,101.4 L1061.7,70.0 L1101.3,290.0 L1141.0,290.0 L1180.7,290.0 L1220.3,290.0 L1260.0,290.0 L1260,290 Z" fill="url(#ag)"/>
+  <path d="M70.0,290.0 L109.7,290.0 L149.3,290.0 L189.0,290.0 L228.7,290.0 L268.3,290.0 L308.0,290.0 L347.7,290.0 L387.3,290.0 L427.0,290.0 L466.7,290.0 L506.3,290.0 L546.0,290.0 L585.7,290.0 L625.3,290.0 L665.0,290.0 L704.7,290.0 L744.3,290.0 L784.0,290.0 L823.7,290.0 L863.3,290.0 L903.0,290.0 L942.7,290.0 L982.3,290.0 L1022.0,101.4 L1061.7,70.0 L1101.3,290.0 L1141.0,290.0 L1180.7,290.0 L1220.3,290.0 L1260.0,290.0" fill="none" stroke="url(#lg)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="70.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>12 nov 2026: 0</title></circle>
+  <circle cx="109.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>13 nov 2026: 0</title></circle>
+  <circle cx="149.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>14 nov 2026: 0</title></circle>
+  <circle cx="189.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>15 nov 2026: 0</title></circle>
+  <circle cx="228.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>16 nov 2026: 0</title></circle>
+  <circle cx="268.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>17 nov 2026: 0</title></circle>
+  <circle cx="308.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>18 nov 2026: 0</title></circle>
+  <circle cx="347.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>19 nov 2026: 0</title></circle>
+  <circle cx="387.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>20 nov 2026: 0</title></circle>
+  <circle cx="427.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>21 nov 2026: 0</title></circle>
+  <circle cx="466.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>22 nov 2026: 0</title></circle>
+  <circle cx="506.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>23 nov 2026: 0</title></circle>
+  <circle cx="546.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>24 nov 2026: 0</title></circle>
+  <circle cx="585.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>25 nov 2026: 0</title></circle>
+  <circle cx="625.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>26 nov 2026: 0</title></circle>
+  <circle cx="665.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>27 nov 2026: 0</title></circle>
+  <circle cx="704.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>28 nov 2026: 0</title></circle>
+  <circle cx="744.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>29 nov 2026: 0</title></circle>
+  <circle cx="784.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>30 nov 2026: 0</title></circle>
+  <circle cx="823.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>01 dez 2026: 0</title></circle>
+  <circle cx="863.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>02 dez 2026: 0</title></circle>
+  <circle cx="903.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>03 dez 2026: 0</title></circle>
+  <circle cx="942.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>04 dez 2026: 0</title></circle>
+  <circle cx="982.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>05 dez 2026: 0</title></circle>
+  <circle cx="1022.0" cy="101.4" r="4.5" fill="#dce0e8" stroke="#8839ef" stroke-width="2.5"><title>06 dez 2026: 6</title></circle>
+  <circle cx="1061.7" cy="70.0" r="4.5" fill="#dce0e8" stroke="#8839ef" stroke-width="2.5"><title>07 dez 2026: 7</title></circle>
+  <circle cx="1101.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>08 dez 2026: 0</title></circle>
+  <circle cx="1141.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>09 dez 2026: 0</title></circle>
+  <circle cx="1180.7" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>10 dez 2026: 0</title></circle>
+  <circle cx="1220.3" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>11 dez 2026: 0</title></circle>
+  <circle cx="1260.0" cy="290.0" r="4.5" fill="#dce0e8" stroke="#acb0be" stroke-width="2.5"><title>12 dez 2026: 0</title></circle>
+</g>
+<text class="t" x="70.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">12/11</text>
+<text class="t" x="189.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">15/11</text>
+<text class="t" x="308.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">18/11</text>
+<text class="t" x="427.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">21/11</text>
+<text class="t" x="546.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">24/11</text>
+<text class="t" x="665.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">27/11</text>
+<text class="t" x="784.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">30/11</text>
+<text class="t" x="903.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">03/12</text>
+<text class="t" x="1022.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">06/12</text>
+<text class="t" x="1141.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">09/12</text>
+<text class="t" x="1260.0" y="314" text-anchor="middle" font-size="12" fill="#8c8fa1">12/12</text>
+</svg>
