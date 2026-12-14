@@ -15,7 +15,7 @@
 <br><br>
 
 [![Portfólio](assets/badges/portfolio.svg)](https://eldermf.github.io/portfolio/)
-[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/eldermf)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/elder-m-fouraux/)
 [![E-mail](assets/badges/email.svg)](mailto:eldermf@bsd.com.br)
 
 ![Disponível](assets/badges/status.svg)

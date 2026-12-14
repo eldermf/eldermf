@@ -117,7 +117,7 @@ def small(label, color, logo=None, message=None, label_bg=None):
 # ── badge catalogue ──────────────────────────────────────────────────────────
 BIG = [
     ("portfolio", "❯ portfólio", "eldermf.github.io", "#8caaee", "globe"),
-    ("linkedin", "LinkedIn", "eldermf", "#85c1dc", "linkedin"),
+    ("linkedin", "LinkedIn", "elder-m-fouraux", "#85c1dc", "linkedin"),
     ("email", "e-mail", "eldermf@bsd.com.br", "#ca9ee6", "mail"),
 ]
 INFO = [
